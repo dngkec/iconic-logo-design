@@ -1,0 +1,11 @@
+{
+  "name": "iconic-logo-design",
+  "version": "1.0.0",
+  "description": "Install the Iconic Logo & Identity Design skill for Codex",
+  "license": "MIT",
+  "repository": "github:dngkec/iconic-logo-design",
+  "engines": { "node": ">=20" },
+  "bin": { "iconic-logo-design": "install.mjs" },
+  "files": ["install.mjs", "skill"],
+  "scripts": { "test": "node --test" }
+}
